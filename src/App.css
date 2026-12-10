@@ -9,15 +9,25 @@ body {
   background: #f8fafc;
   color: #0f172a;
   margin: 0;
-  padding: 28px;
+  padding: 0;
 }
 
 .page {
   width: 100%;
+  padding: 28px;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
 }
 
 .header h1 {
-  margin: 0 0 8px;
+  margin: 0;
   font-size: 22px;
 }
 
@@ -183,10 +193,25 @@ body {
   object-fit: contain;
 }
 
+.card-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
 .title {
   font-weight: 700;
   font-size: 15px;
-  margin-bottom: 4px;
+  min-width: 0;
+}
+
+.card-edit-btn {
+  padding-inline: 4px !important;
+  height: auto !important;
+  font-size: 12px !important;
+  flex-shrink: 0;
 }
 
 .en {
@@ -399,10 +424,18 @@ body {
   line-height: 1.55;
 }
 
+.modal-bottom-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
 .modal-swatches {
   display: flex;
   flex-wrap: wrap;
   gap: 5px;
+  flex: 1;
 }
 
 .modal-swatches .sw {

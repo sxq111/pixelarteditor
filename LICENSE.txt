@@ -1,22 +1,57 @@
-Source Artwork Attribution (400 Pixel-Art Map Candidates)
-=========================================================
+Source Artwork Attribution (1,100 Pixel-Art Map Candidates)
+===========================================================
 
-All 400 pixel-art PNG images in `pixel-art/` are cleanly quantized to <= 14
-opaque flat colors (full facial & fine detail preserved, zero anti-aliasing
-fringes, no #000000 foreground collision) and are derived from two
-commercial-friendly open-licensed sets:
+All 1,100 pixel-art PNG images in `pixel-art/` are cleanly quantized to flat
+opaque colors (images 01–400: <= 14 colors; images 401–900: <= 20 colors;
+images 901–1100: <= 18 colors, 160x160–192x192, zero anti-aliasing fringes,
+no #000000 foreground collision) and are derived from commercial-friendly
+open-licensed sets (no NC / no SA):
 
 1. Images 01–30 (72x72):
    Derived from Twemoji (https://github.com/jdecked/twemoji)
    License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
    https://creativecommons.org/licenses/by/4.0/
 
-2. Images 31–400 (128x128):
+2. Images 31–400 (128x128) & part of 401–600 (128x128–192x192):
    Derived from Google Noto Emoji (https://github.com/googlefonts/noto-emoji)
    License: Apache License, Version 2.0
    https://www.apache.org/licenses/LICENSE-2.0
 
+3. Part of 401–600 (128x128–192x192):
+   Derived from Iconito Food (https://github.com/iconi-to/free-food)
+   License: MIT License
+   https://github.com/iconi-to/free-food/blob/main/LICENSE
+
+4. Part of 401–600 (160x160):
+   Derived from Streamline Emojis (https://www.streamlinehq.com/)
+   License: Creative Commons Attribution 4.0 International (CC-BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/
+
+5. Part of 401–600 (160x160):
+   Derived from Mozilla FxEmoji (https://github.com/mozilla/fxemoji)
+   License: Apache License, Version 2.0
+   https://www.apache.org/licenses/LICENSE-2.0
+
+6. Images 601–900 (160x160–192x192, World Dishes / Pastries & Desserts / Street Snacks):
+   Derived from SVG Repo commercial-free collections (https://www.svgrepo.com/page/licensing/):
+   - SVG Repo Free Commercial / CC0 & OpenGameArt Public Domain (PD / CC0 1.0)
+   - designmodo (MIT License)
+   - Muhammad Ridlo, soco-st, Yu-Chun Chou, Justicon (CC-BY 4.0)
+
+7. Images 901–1044 (192x192, Semi-Realistic Lineless World Dishes / Pastries & Desserts / Street Snacks):
+   Original semi-realistic pixel artwork created for this collection.
+   License: CC0 1.0 / Free Commercial Use (no attribution required)
+
+8. Images 1045–1100 (160x160, Semi-Realistic 3D-Shaded Lineless Food & Desserts):
+   Derived from Microsoft Fluent UI Emoji (https://github.com/microsoft/fluentui-emoji)
+   License: MIT License
+   https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE
+
 Commercial Use (Google Play / Apple App Store / WeChat Mini-Games with Ads & IAP):
-Both CC-BY 4.0 and Apache 2.0 permit commercial use and modification. Simply
-include a brief credit in your app's About / Credits screen or license notice:
-"Some pixel artwork adapted from Google Noto Emoji (Apache 2.0) and Twemoji (CC-BY 4.0)."
+All included licenses (CC0/PD, SVG Repo Free Commercial, MIT, Apache 2.0, CC-BY 4.0)
+permit commercial use and modification. Simply include a brief credit in your app's
+About / Credits screen or license notice:
+"Some pixel artwork adapted from Microsoft Fluent UI Emoji (MIT), Google Noto Emoji
+(Apache 2.0), Iconito Food (MIT), Mozilla FxEmoji (Apache 2.0), Twemoji (CC-BY 4.0),
+Streamline Emojis (CC-BY 4.0), and SVG Repo open-licensed contributors (CC0 / MIT /
+CC-BY 4.0: Muhammad Ridlo, soco-st, Yu-Chun Chou, Justicon, designmodo)."

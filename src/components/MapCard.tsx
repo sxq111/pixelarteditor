@@ -1,12 +1,15 @@
 import { memo } from 'react';
+import { EditOutlined } from '@ant-design/icons';
+import { Button } from 'antd';
 import type { MapItem } from '../types/map';
 
 interface MapCardProps {
   item: MapItem;
   onSelect: (item: MapItem) => void;
+  onEdit: (item: MapItem) => void;
 }
 
-export const MapCard = memo(function MapCard({ item, onSelect }: MapCardProps) {
+export const MapCard = memo(function MapCard({ item, onSelect, onEdit }: MapCardProps) {
   return (
     <article className="card">
       <button
@@ -19,8 +22,19 @@ export const MapCard = memo(function MapCard({ item, onSelect }: MapCardProps) {
         <img src={item.imageUrl} alt={item.en} loading="lazy" />
       </button>
 
-      <div className="title">
-        {item.zh} <span className="en">{item.en}</span>
+      <div className="card-title-row">
+        <div className="title">
+          {item.zh} <span className="en">{item.en}</span>
+        </div>
+        <Button
+          size="small"
+          type="link"
+          icon={<EditOutlined />}
+          className="card-edit-btn"
+          onClick={() => onEdit(item)}
+        >
+          去编辑
+        </Button>
       </div>
       <div className="meta">
         {item.file} · {item.width}×{item.height} · <strong>{item.colorCount} 色</strong>

@@ -1,4 +1,6 @@
 import { useEffect, useState } from 'react';
+import { EditOutlined } from '@ant-design/icons';
+import { Button } from 'antd';
 import type { MapItem, PixelStats } from '../types/map';
 import { computeValidPixelsFromUrl } from '../utils/pixelCounter';
 
@@ -8,6 +10,7 @@ interface PixelModalProps {
   totalVisible: number;
   onClose: () => void;
   onNavigate: (direction: 'prev' | 'next') => void;
+  onEdit: (item: MapItem) => void;
 }
 
 type ComputeState =
@@ -21,6 +24,7 @@ export function PixelModal({
   totalVisible,
   onClose,
   onNavigate,
+  onEdit,
 }: PixelModalProps) {
   const [computeState, setComputeState] = useState<ComputeState>({ status: 'loading' });
 
@@ -179,15 +183,25 @@ export function PixelModal({
           )}
         </div>
 
-        <div className="modal-swatches">
-          {item.colors.map((hex) => (
-            <span
-              key={hex}
-              className="sw"
-              style={{ backgroundColor: hex }}
-              title={hex}
-            />
-          ))}
+        <div className="modal-bottom-row">
+          <div className="modal-swatches">
+            {item.colors.map((hex) => (
+              <span
+                key={hex}
+                className="sw"
+                style={{ backgroundColor: hex }}
+                title={hex}
+              />
+            ))}
+          </div>
+          <Button
+            type="primary"
+            size="small"
+            icon={<EditOutlined />}
+            onClick={() => onEdit(item)}
+          >
+            去编辑
+          </Button>
         </div>
       </div>
     </div>
