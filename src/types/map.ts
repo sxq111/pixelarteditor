@@ -23,7 +23,14 @@ export interface MapItem extends RawMapItem {
   imageUrl: string;
 }
 
-export type FilterKey = 'NEW200_REAL' | 'NEW300' | 'NEW200' | 'NEW100' | 'ALL' | (string & {});
+export type FilterKey =
+  | 'NEW875_14C'
+  | 'NEW200_REAL'
+  | 'NEW300'
+  | 'NEW200'
+  | 'NEW100'
+  | 'ALL'
+  | (string & {});
 
 export interface FilterOption {
   key: FilterKey;

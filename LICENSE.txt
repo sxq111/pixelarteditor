@@ -1,11 +1,11 @@
-Source Artwork Attribution (1,100 Pixel-Art Map Candidates)
+Source Artwork Attribution (1,975 Pixel-Art Map Candidates)
 ===========================================================
 
-All 1,100 pixel-art PNG images in `pixel-art/` are cleanly quantized to flat
+All 1,975 pixel-art PNG images in `pixel-art/` are cleanly quantized to flat
 opaque colors (images 01–400: <= 14 colors; images 401–900: <= 20 colors;
-images 901–1100: <= 18 colors, 160x160–192x192, zero anti-aliasing fringes,
-no #000000 foreground collision) and are derived from commercial-friendly
-open-licensed sets (no NC / no SA):
+images 901–1100: <= 18 colors, 160x160–192x192; images 1101–1975: <= 14 colors,
+160x160; zero anti-aliasing fringes, no #000000 foreground collision) and are
+derived from commercial-friendly open-licensed sets (no NC / no SA):
 
 1. Images 01–30 (72x72):
    Derived from Twemoji (https://github.com/jdecked/twemoji)
@@ -46,6 +46,10 @@ open-licensed sets (no NC / no SA):
    Derived from Microsoft Fluent UI Emoji (https://github.com/microsoft/fluentui-emoji)
    License: MIT License
    https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE
+
+9. Images 1101–1975 (160x160, <= 14 colors, Semi-Realistic World Cuisine Collection):
+   Original semi-realistic pixel artwork created for this collection.
+   License: CC0 1.0 / Free Commercial Use (no attribution required)
 
 Commercial Use (Google Play / Apple App Store / WeChat Mini-Games with Ads & IAP):
 All included licenses (CC0/PD, SVG Repo Free Commercial, MIT, Apache 2.0, CC-BY 4.0)

@@ -55,7 +55,7 @@ export const MAP_ITEMS: MapItem[] = manifest.maps.map((item, index) => {
   return {
     ...item,
     id,
-    isNew: id >= 901,
+    isNew: id >= 1101,
     categoryZh: CATEGORY_LABELS[item.category] ?? item.category,
     imageUrl: `pixel-art/${item.file}`,
   };
@@ -63,7 +63,8 @@ export const MAP_ITEMS: MapItem[] = manifest.maps.map((item, index) => {
 
 export const MAP_SUMMARY = (() => {
   const total = MAP_ITEMS.length;
-  const newRealisticCount = MAP_ITEMS.filter((m) => m.id >= 901).length;
+  const new14cCount = MAP_ITEMS.filter((m) => m.id >= 1101).length;
+  const newRealisticCount = MAP_ITEMS.filter((m) => m.id >= 901 && m.id <= 1100).length;
   const newDishesCount = MAP_ITEMS.filter((m) => m.id >= 601 && m.id <= 900).length;
   const newFoodCount = MAP_ITEMS.filter((m) => m.id >= 401 && m.id <= 600).length;
   const retroNewCount = MAP_ITEMS.filter((m) => m.id >= 301 && m.id <= 400).length;
@@ -71,6 +72,7 @@ export const MAP_SUMMARY = (() => {
   const maxColorCount = MAP_ITEMS.reduce((max, m) => Math.max(max, m.colorCount), 0);
   return {
     total,
+    new14cCount,
     newRealisticCount,
     newDishesCount,
     newFoodCount,
@@ -99,13 +101,14 @@ export const FILTER_OPTIONS: FilterOption[] = (() => {
   }
 
   return [
-    { key: 'NEW200_REAL', label: '本次写实新增 901–1100', count: MAP_SUMMARY.newRealisticCount },
+    { key: 'NEW875_14C', label: '本次14色新增 1101–1975', count: MAP_SUMMARY.new14cCount },
     { key: 'ALL', label: '全部', count: MAP_SUMMARY.total },
     ...orderedCategories.slice(0, 4).map((cat) => ({
       key: cat,
       label: CATEGORY_LABELS[cat] ?? cat,
       count: categoryCounts.get(cat) ?? 0,
     })),
+    { key: 'NEW200_REAL', label: '写实美食 901–1100', count: MAP_SUMMARY.newRealisticCount },
     { key: 'NEW300', label: '成菜 601–900', count: MAP_SUMMARY.newDishesCount },
     { key: 'NEW200', label: '水果美食 401–600', count: MAP_SUMMARY.newFoodCount },
     { key: 'NEW100', label: '复古物件 301–400', count: MAP_SUMMARY.retroNewCount },

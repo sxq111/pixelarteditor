@@ -16,15 +16,23 @@ export const MapCard = memo(function MapCard({ item, onSelect, onEdit }: MapCard
         type="button"
         className="thumb"
         onClick={() => onSelect(item)}
-        aria-label={`查看 ${item.zh} (${item.en}) 有效像素数量`}
+        aria-label={
+          item.en ? `查看 ${item.zh} (${item.en}) 有效像素数量` : `查看 ${item.zh} 有效像素数量`
+        }
       >
         {item.isNew && <span className="badge-new">NEW</span>}
-        <img src={item.imageUrl} alt={item.en} loading="lazy" />
+        <img src={item.imageUrl} alt={item.en || item.zh} loading="lazy" />
       </button>
 
       <div className="card-title-row">
         <div className="title">
-          {item.zh} <span className="en">{item.en}</span>
+          {item.zh}
+          {item.en && (
+            <>
+              {' '}
+              <span className="en">{item.en}</span>
+            </>
+          )}
         </div>
         <Button
           size="small"

@@ -10,7 +10,7 @@ import type { FilterKey, MapItem } from '../types/map';
 
 export function GalleryPage() {
   const navigate = useNavigate();
-  const [activeFilter, setActiveFilter] = useState<FilterKey>('NEW200_REAL');
+  const [activeFilter, setActiveFilter] = useState<FilterKey>('NEW875_14C');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedItem, setSelectedItem] = useState<MapItem | null>(null);
 
@@ -20,15 +20,17 @@ export function GalleryPage() {
       const matchesFilter =
         activeFilter === 'ALL'
           ? true
-          : activeFilter === 'NEW200_REAL'
-            ? item.id >= 901
-            : activeFilter === 'NEW300'
-              ? item.id >= 601 && item.id <= 900
-              : activeFilter === 'NEW200'
-                ? item.id >= 401 && item.id <= 600
-                : activeFilter === 'NEW100'
-                  ? item.id >= 301 && item.id <= 400
-                  : item.category === activeFilter;
+          : activeFilter === 'NEW875_14C'
+            ? item.id >= 1101
+            : activeFilter === 'NEW200_REAL'
+              ? item.id >= 901 && item.id <= 1100
+              : activeFilter === 'NEW300'
+                ? item.id >= 601 && item.id <= 900
+                : activeFilter === 'NEW200'
+                  ? item.id >= 401 && item.id <= 600
+                  : activeFilter === 'NEW100'
+                    ? item.id >= 301 && item.id <= 400
+                    : item.category === activeFilter;
 
       if (!matchesFilter) return false;
       if (!q) return true;
@@ -96,7 +98,7 @@ export function GalleryPage() {
           {MAP_SUMMARY.avgColorCount.toFixed(1)} 色/张，最高 {MAP_SUMMARY.maxColorCount}{' '}
           色），默认展示本次新增的{' '}
           <strong>
-            {MAP_SUMMARY.newRealisticCount} 张半写实无黑边美食（901–1100：144 张原创半写实成菜/糕点/小吃 + 56 张 Fluent Emoji 立体餐点，160×160–192×192，≤ 18 色）
+            {MAP_SUMMARY.new14cCount} 张 14 色以内各国美食（1101–1975：美食图片1～美食图片{MAP_SUMMARY.new14cCount}，160×160，≤ 14 色）
           </strong>
           ，点击上方标签可按分类查看或切换全部 {MAP_SUMMARY.total}{' '}
           张，点击任意图片可实时计算有效像素或直接「去编辑」。

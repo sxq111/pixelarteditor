@@ -107,12 +107,18 @@ export function PixelModal({
         </button>
 
         <div className="modal-preview">
-          <img src={item.imageUrl} alt={item.en} />
+          <img src={item.imageUrl} alt={item.en || item.zh} />
         </div>
 
         <div className="modal-header-row">
           <div className="modal-title" id="modalTitle">
-            {item.zh} <span className="en">{item.en}</span>
+            {item.zh}
+            {item.en && (
+              <>
+                {' '}
+                <span className="en">{item.en}</span>
+              </>
+            )}
           </div>
           {totalVisible > 1 && (
             <div className="modal-nav">
